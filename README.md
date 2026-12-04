@@ -86,6 +86,7 @@ blocks visible light. Replace it with an M12 lens that has an IR-cut filter, the
 
 ```
 ./focus_preview.py /dev/video2 /dev/video4      # open http://<host>:8713/
+# /dev/videoN numbers can swap on replug; /dev/v4l/by-id/usb-*-video-index0 names stay fixed
 ```
 
 The page shows both cameras live with a sharpness number each (the JPEG frame size). Point the
