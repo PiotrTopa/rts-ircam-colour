@@ -92,6 +92,12 @@ The page shows both cameras live with a sharpness number each (the JPEG frame si
 camera at a detailed, well-lit scene at the distance you care about, keep it still, and turn the
 lens until the number peaks. Lock the lens with its ring or a drop of varnish.
 
+If the new lens will not focus because it needs to sit further from the sensor than the stock holder allows,
+a printed spacer under the holder fixes it. The spacer used here, the module's measured dimensions and a
+windscreen mount for it are in the chris-roadsense repository:
+[docs/DUALCAM.md](https://github.com/PiotrTopa/chris-roadsense/blob/main/docs/DUALCAM.md)
+(CAD sources in `hardware/dualcam/`).
+
 ### 6. Check
 
 ```
